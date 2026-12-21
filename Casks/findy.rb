@@ -1,9 +1,9 @@
 cask "findy" do
   arch arm: "Apple-Silicon", intel: "Intel"
 
-  version "0.9.0"
-  sha256 arm:   "00bf49fe4b3b53979c7275f8e5d2ca36dd428152c8d41a77478f61163f0dd0af",
-         intel: "dad5f8e593b6867329830a4ed1cfd981536356cd5d4f14c351661aedfaea2e47"
+  version "0.10.0"
+  sha256 arm:   "44af1089a5baf001c380f392200122df2defef52afd5680e665152d1f823f7eb",
+         intel: "c5101a1335dbae681d556de0924ada104186ec78df29e5267eeb65c27a37e9b7"
 
   url "https://github.com/YuraBerez/findy/releases/download/v#{version}/Findy-#{version}-macOS-#{arch}.dmg"
   name "Findy"
